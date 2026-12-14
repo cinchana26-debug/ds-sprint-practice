@@ -1,0 +1,13 @@
+VERCEL DEPLOY (SHAREABLE WEBSITE)
+
+1. Extract DS-Sprint-Vercel-Project.zip.
+2. Create a GitHub repository at https://github.com/new
+3. Upload all files inside the extracted ds-mcq-practice folder to the repository.
+4. Open https://vercel.com/new and import that GitHub repository.
+5. Framework preset: Vite
+   Build command: npm run build
+   Output directory: dist
+6. Click Deploy.
+7. Copy the generated https://....vercel.app URL and share it.
+
+No environment variables or database are required.
